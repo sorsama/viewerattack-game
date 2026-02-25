@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Streamer vs Viewers</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <!-- LEFT SIDE: Streamer -->
+      <div class="streamer-section">
+        <div class="status-bar-container streamer-hp-container glass-panel">
+          <div class="status-label">STREAMER HP</div>
+          <div class="status-track">
+            <div
+              class="status-fill streamer-hp-fill"
+              id="streamer-hp-fill"
+            ></div>
+            <div class="status-text" id="streamer-hp-text">10000 / 10000</div>
+          </div>
+        </div>
+        <div class="streamer-sprite-container" id="streamer-container">
+          <div class="streamer-sprite placeholder" id="streamer-avatar">
+            <div class="avatar-text">VTuber<br />Sprite</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CENTER SIDE: Feed -->
+      <div class="feed-section">
+        <div class="feed-container" id="activity-feed">
+          <!-- Feed items will be injected here -->
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE: Viewers -->
+      <div class="viewers-section relative">
+        <!-- Power Ups (Gifts) -->
+        <div class="power-ups-container glass-panel">
+          <h3 class="panel-title">Power-Up Gifts</h3>
+          <div class="gifts-grid" id="gifts-grid">
+            <!-- Gifts will be injected dynamically by script.js -->
+          </div>
+        </div>
+
+        <!-- Viewer Bars -->
+        <div class="viewer-bars-container glass-panel">
+          <div class="status-bar-container">
+            <div class="status-label">FOOD BAR (Use !food)</div>
+            <div class="status-track">
+              <div class="status-fill food-fill" id="food-fill"></div>
+              <div class="status-text" id="food-text">1000 / 1000</div>
+            </div>
+          </div>
+          <div class="status-bar-container mt-2">
+            <div class="status-label">VIEWER HP</div>
+            <div class="status-track">
+              <div class="status-fill viewer-hp-fill" id="viewer-hp-fill"></div>
+              <div class="status-text" id="viewer-hp-text">5000 / 5000</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Viewing Area -->
+        <div class="viewer-area-container" id="viewer-area">
+          <!-- Viewer avatars will spawn here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Mock Control Panel (For testing logic locally) -->
+    <div class="mock-controls glass-panel">
+      <h3>Test Controls (Mock)</h3>
+      <div class="control-row">
+        <button onclick="mockAction('join')">Simulate Join</button>
+        <button onclick="mockAction('like')">Simulate Like (Attack)</button>
+        <button onclick="mockAction('food')">Simulate !food</button>
+        <button onclick="mockAction('gift_rose')">Simulate Rose</button>
+        <button onclick="mockAction('gift_rocket')">Simulate Rocket</button>
+        <button onclick="mockAction('streamer_attack')">
+          Streamer Attacks Viewers
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
